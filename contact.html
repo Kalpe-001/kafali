@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+    <nav>
+        <img src="assets/vectors/logo.png" alt="">
+        <div class="hamburger">
+            <button onclick="sidemenu()" id="menuBtn"><img src="assets/vectors/hamburger.png" alt=""></button>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="home.html#packages">PACKAGES</a></li>
+        </ul>
+    </nav>
+    <div class="hero">
+        <img src="assets/hero1.jpeg" alt="">
+        <h1>CONTACT US</h1>
+        <p>Whether you're planning a trek, a tour, or simply have a question, we're here to help you explore the best of West Nepal</p>
+    </div>
+        <div class="overlay" id="overlay" onclick="sidemenu()"></div>
+        <div class="form">
+            <form action="" onsubmit="handleSubmit(event)">
+                <label for="Name">Name</label>
+                <input type="text" placeholder="" required>
+                <label for="Email">Email</label>
+                <input type="text" placeholder="" required>
+                <label for="">Phone Number</label>
+                <input type="text" placeholder="Include country code" required>
+                <label for="">Subject</label>
+                <input type="text" placeholder="" required>
+                <textarea type="text" placeholder="Enter your message here...." required></textarea>
+                <button type="submit">SEND MESSAGE</button>
+            </form>
+        </div>
+            <div class="footer">
+        <div class="top">
+            <img src="assets/vectors/logo.png" alt="">
+            <button id="toTopBtn">↑ </button></div>
+                <div class="sections">
+        <h1>SUPPORT</h1>
+        <ul>
+            <li><a href="">FAQs</a></li>
+            <li><a href="">Contact Us</a></li>
+            <li><a href="">Whatsapp</a></li>                        
+            
+        </ul>
+        <h1>OUR TRIPS</h1>
+        <ul>
+            <li><a href="">Saipal</a></li>
+            <li><a href="">Api</a></li>
+            <li><a href="">Khaptad</a></li>
+            <li><a href="">Rara</a></li>
+            <li><a href="">Shey Phoksundo</a></li>
+            <li><a href="">Mustang</a></li>
+            <li><a href="">Rafting</a></li>
+            <li><a href="">Jungle Safari</a></li>
+        </ul>
+        <h1>FOLLOW US ON</h1>
+        <ul>
+            <li><a href="">Instagram</a></li>
+            <li><a href="">Facebook</a></li>
+        </ul>
+    </div>
+    </div>
+    <div id="toast" class="toast">
+  <span> Message sent successfully <br>We'll get back to you within 24 hours</span>
+</div>
+</body>
+
+<script>
+function sidemenu(){
+    const menu = document.getElementById("navLinks");
+    const btn = document.getElementById("menuBtn");
+    const overlay = document.getElementById("overlay");
+
+    menu.classList.toggle("open");
+    btn.classList.toggle("active");
+    overlay.classList.toggle("active");
+}
+  document.getElementById("toTopBtn").addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+
+function showToast(message = "Message sent successfully") {
+  const toast = document.getElementById("toast");
+
+  // change text dynamically
+  toast.querySelector("span").textContent = message;
+
+  // show toast
+  toast.classList.add("show");
+
+  // hide after 3 seconds
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 3000);
+}
+function handleSubmit(event) {
+  event.preventDefault();
+
+  // show toast
+  showToast("We’ll get back to you within 24 hours");
+
+  // reset form
+  event.target.reset();
+}
+</script>
+</html>

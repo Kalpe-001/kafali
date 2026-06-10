@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <img src="assets/vectors/logo.png" alt="">
+        <div class="hamburger">
+            <button onclick="sidemenu()" id="menuBtn"><img src="assets/vectors/hamburger.png" alt=""></button>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="home.html#packages">PACKAGES</a></li>
+        </ul>
+    </nav>
+        <div class="overlay" id="overlay" onclick="sidemenu()"></div>
+    <div class="hero">
+        <img src="assets/hero.jpg" alt="">
+        <h1>POPULAR PACKAGES</h1>
+    </div>
+    <div class="filters">
+        <a href="home.html" class="cards active">
+            <img src="assets/vectors/v1.png" alt="">
+            <p>Our Packages</p>
+        </a>
+        <a href="destination.html" class="cards">
+            <img src="assets/vectors/v3.png" alt="">
+            <p>About the Destination</p>
+        </a>
+        <a href="about.html" class="cards">
+            <img src="assets/vectors/f3.png" alt="">
+            <p>About our Local Team</p>
+        </a>
+    </div>
+    <div class="packages" id="packages">
+        <div class="infotab">
+            <p>Showing <span>9</span> of <span>9</span> results </p>
+        </div>
+        <div class="containers">
+            <div class="container">
+                <img src="assets/packages/saipal.jpg" alt="">
+                <div class="info">
+                    <h1>SAIPAL BASE <br> CAMP</h1>
+                <h3>Nepal</h3>
+                </div>
+                <ul>
+                    <li>Follow in the footsteps of Mt. Saipal</li>
+                    <li>Climb to Saipal Base Camp for Breathtaking views</li>
+                    <li>Explore local communities, culture and traditions</li>
+                    <li>Extra night in Dhangadhi </li>
+                </ul>
+                <div class="meta">
+                    <div class="time"><p><span>12</span> DAYS</p></div>
+                    <div class="category"><p>Trekking</p></div>
+                    <div class="difficulty"><div class="wheel moderate"></div><p>MODERATE</p></div>
+                </div>
+                <div class="buttons">
+                    <a href="booking.html?trip=saipal"><button class="book">BOOK NOW</button></a>
+                    <a href="saipal.html"><button class="enquire">VIEW MORE</button></a>
+                </div>
+                <div class="pricing"><p>from <span>$965</span> <span style="text-decoration:line-through; font-size: 1rem; font-weight: 400;color: rgb(233, 79, 79);">$1075</span></p></div>
+            </div>
+            <hr>
+            <div class="container">
+  <img src="assets/packages/api.jpg" alt="Api Base Camp">
+
+  <div class="info">
+    <h1>API BASE <br> CAMP</h1>
+    <h3>Nepal</h3>
+  </div>
+
+  <ul>
+    <li>Trek to the base of Mt. Api in far-west Nepal</li>
+    <li>Walk through untouched alpine forests and valleys</li>
+    <li>Experience remote village lifestyles and culture</li>
+    <li>Stunning views of Api, Nampa and surrounding peaks</li>
+  </ul>
+
+  <div class="meta">
+    <div class="time"><p><span>10</span> DAYS</p></div>
+    <div class="category"><p>Trekking</p></div>
+    <div class="difficulty"><div class="wheel advanced"></div><p>CHALLENGING</p></div>
+  </div>
+
+  <div class="buttons">
+                    <a href="booking.html?trip=api"><button class="book">BOOK NOW</button></a>
+                    <a href="api.html"><button class="enquire">VIEW MORE</button></a>
+                </div>
+
+  <div class="pricing">
+    <p>from <span>$899</span> <span style="text-decoration:line-through; font-size:1rem;color: rgb(233, 79, 79); font-weight: 400">$1050</span></p>
+  </div>
+            </div>
+            <hr>
+            <div class="container">
+  <img src="assets/packages/khaptad.jpg" alt="Khaptad National Park">
+
+  <div class="info">
+    <h1>KHAPTAD <br> NATIONAL PARK</h1>
+    <h3>Nepal</h3>
+  </div>
+
+  <ul>
+    <li>Explore peaceful rolling meadows and dense forests</li>
+    <li>Visit sacred Khaptad Baba Ashram and spiritual sites</li>
+    <li>Spot diverse flora, fauna, and rare bird species</li>
+    <li>Enjoy serene Himalayan landscapes and sunrise views</li>
+  </ul>
+
+  <div class="meta">
+    <div class="time"><p><span>7</span> DAYS</p></div>
+    <div class="category"><p>Trekking</p></div>
+    <div class="difficulty"><div class="wheel easy"></div><p>EASY</p></div>
+  </div>
+
+  <div class="buttons">
+                    <a href="booking.html?trip=khaptad"><button class="book">BOOK NOW</button></a>
+                    <a href="khaptad.html"><button class="enquire">VIEW MORE</button></a>
+                </div>
+
+  <div class="pricing">
+    <p>from <span>$520</span> <span style="text-decoration:line-through; font-size:1rem;color: rgb(233, 79, 79); font-weight: 400">$600</span></p>
+  </div>
+            </div>
+            <hr>
+            <div class="container">
+  <img src="assets/packages/rara.jpg" alt="Rara Lake">
+
+  <div class="info">
+    <h1>RARA LAKE <br> TOUR</h1>
+    <h3>Nepal</h3>
+  </div>
+
+  <ul>
+    <li>Visit Nepal’s largest and most stunning alpine lake</li>
+    <li>Walk through Rara National Park’s pristine trails</li>
+    <li>Relax with peaceful mountain and lake scenery</li>
+    <li>Explore remote villages and local culture</li>
+  </ul>
+
+  <div class="meta">
+    <div class="time"><p><span>6</span> DAYS</p></div>
+    <div class="category"><p>Tour</p></div>
+    <div class="difficulty"><div class="wheel easy"></div><p>EASY</p></div>
+  </div>
+
+<div class="buttons">
+                    <a href="booking.html?trip=rara"><button class="book">BOOK NOW</button></a>
+                    <a href="rara.html"><button class="enquire">VIEW MORE</button></a>
+                </div>
+  <div class="pricing">
+    <p>from <span>$450</span> <span style="text-decoration:line-through; font-size:1rem;color: rgb(233, 79, 79); font-weight: 400">$520</span></p>
+  </div>
+            </div>
+            <hr>
+            <div class="container">
+  <img src="assets/packages/shey-phoksundo.jpeg" alt="Shey Phoksundo">
+
+  <div class="info">
+    <h1>SHEY PHOKSUNDO <br> NATIONAL PARK</h1>
+    <h3>Nepal</h3>
+  </div>
+
+  <ul>
+    <li>Witness the turquoise beauty of Phoksundo Lake</li>
+    <li>Explore Dolpo region’s unique Tibetan culture</li>
+    <li>Trek through rugged Himalayan landscapes</li>
+    <li>Visit ancient monasteries and remote villages</li>
+  </ul>
+
+  <div class="meta">
+    <div class="time"><p><span>8</span> DAYS</p></div>
+    <div class="category"><p>Tour</p></div>
+    <div class="difficulty"><div class="wheel moderate"></div><p>MODERATE</p></div>
+  </div>
+
+ <div class="buttons">
+                    <a href="booking.html?trip=shey_phoksundo"><button class="book">BOOK NOW</button></a>
+                    <a href="phoksundo.html"><button class="enquire">VIEW MORE</button></a>
+                </div>
+
+  <div class="pricing">
+    <p>from <span>$780</span> <span style="text-decoration:line-through; font-size:1rem;color: rgb(233, 79, 79); font-weight: 400">$880</span></p>
+  </div>
+            </div>
+            <hr>
+            <div class="container">
+  <img src="assets/packages/mustang.jpg" alt="Mustang Tour">
+
+  <div class="info">
+    <h1>MUSTANG <br> TOUR</h1>
+    <h3>Nepal</h3>
+  </div>
+
+  <ul>
+    <li>Explore the mystical landscapes of Upper Mustang</li>
+    <li>Visit ancient walled city of Lo Manthang</li>
+    <li>Experience Tibetan-influenced desert culture</li>
+    <li>Scenic flight or drive through dramatic terrain</li>
+  </ul>
+
+  <div class="meta">
+    <div class="time"><p><span>9</span> DAYS</p></div>
+    <div class="category"><p>Tour</p></div>
+    <div class="difficulty"><div class="wheel moderate"></div><p>MODERATE</p></div>
+  </div>
+
+<div class="buttons">
+                    <a href="booking.html?trip=mustang"><button class="book">BOOK NOW</button></a>
+                    <a href="mustang.html"><button class="enquire">VIEW MORE</button></a>
+                </div>
+
+  <div class="pricing">
+    <p>from <span>$920</span> <span style="text-decoration:line-through; font-size:1rem;color: rgb(233, 79, 79); font-weight: 400">$1050</span></p>
+  </div>
+            </div>
+            <hr>
+            <div class="container">
+  <img src="assets/packages/shuklaphanta.jpg" alt="Jungle Safari">
+
+  <div class="info">
+    <h1>JUNGLE <br> SAFARI</h1>
+    <h3>Nepal</h3>
+  </div>
+
+  <ul>
+    <li>Explore Chitwan or Bardiya National Park wildlife</li>
+    <li>Spot rhinos, deer, crocodiles and exotic birds</li>
+    <li>Enjoy jeep safari and canoe rides</li>
+    <li>Experience Tharu culture and traditions</li>
+  </ul>
+
+  <div class="meta">
+    <div class="time"><p><span>3</span> DAYS</p></div>
+    <div class="category"><p>Adventure</p></div>
+    <div class="difficulty"><div class="wheel easy"></div><p>EASY</p></div>
+  </div>
+
+<div class="buttons">
+                    <a href="booking.html?trip=jungle_safari"><button class="book">BOOK NOW</button></a>
+                    <a href="safari.html"><button class="enquire">VIEW MORE</button></a>
+                </div>
+
+  <div class="pricing">
+    <p>from <span>$220</span> <span style="text-decoration:line-through; font-size:1rem;color: rgb(233, 79, 79); font-weight: 400">$260</span></p>
+  </div>
+            </div>
+            <hr>
+            <div class="container">
+  <img src="assets/packages/junglewalk.jpg" alt="Jungle Walk">
+
+  <div class="info">
+    <h1>JUNGLE <br> WALK</h1>
+    <h3>Nepal</h3>
+  </div>
+
+  <ul>
+    <li>Guided walking exploration inside national parks</li>
+    <li>Learn about flora, fauna and ecosystems</li>
+    <li>Bird watching and wildlife tracking experience</li>
+    <li>Peaceful nature immersion experience</li>
+  </ul>
+
+  <div class="meta">
+    <div class="time"><p><span>2</span> DAYS</p></div>
+    <div class="category"><p>Adventure</p></div>
+    <div class="difficulty"><div class="wheel moderate"></div><p>MODERATE</p></div> 
+  </div>
+
+<div class="buttons">
+                    <a href="booking.html?trip=jungle_walk"><button class="book">BOOK NOW</button></a>
+                    <a href="junglewalk.html"><button class="enquire">VIEW MORE</button></a>
+                </div>
+  <div class="pricing">
+    <p>from <span>$120</span> <span style="text-decoration:line-through; font-size:1rem;color: rgb(233, 79, 79); font-weight: 400">$150</span></p>
+  </div>
+            </div>
+            <hr>
+            <div class="container">
+  <img src="assets/packages/rafting.jpg" alt="Rafting Adventure">
+
+  <div class="info">
+    <h1>RIVER <br> RAFTING</h1>
+    <h3>Nepal</h3>
+  </div>
+
+  <ul>
+    <li>White-water rafting in Nepal’s top rivers</li>
+    <li>Adrenaline-filled rapids and scenic valleys</li>
+    <li>Professional safety guides included</li>
+    <li>Camping and riverside adventure experience</li>
+  </ul>
+
+  <div class="meta">
+    <div class="time"><p><span>1</span> DAY</p></div>
+    <div class="category"><p>Adventure</p></div>
+    <div class="difficulty"><div class="wheel easy"></div><p>EASY</p></div>
+  </div>
+
+<div class="buttons">
+                    <a href="booking.html?trip=rafting"><button class="book">BOOK NOW</button></a>
+                    <a href="rafting.html"><button class="enquire">VIEW MORE</button></a>
+                </div>
+  <div class="pricing">
+    <p>from <span>$90</span> <span style="text-decoration:line-through; font-size:1rem;color: rgb(233, 79, 79); font-weight: 400">$120</span></p>
+  </div>
+            </div>
+            <hr>
+        </div>
+        
+    </div>
+    <div class="about">
+        <h1>WEST NEPAL, UNFILTERED</h1>
+        <p>
+West Nepal is where the noise slowly fades and the world feels more honest. It is a land of deep valleys, quiet trails, untouched forests, and mountains that do not try to impress you. They simply stand there, vast and steady, as they always have. This is where Kafali Adventure begins.
+We did not build this as just another travel company. We built it as a way to bring people closer to places that still feel real. In the west of Nepal, trekking is not only about reaching a destination, adventure is not only about adrenaline, and tours are not only about sightseeing. They all come together into one experience of presence, of nature, culture, and silence.
+We bring together trekking journeys that challenge you and ground you, adventures that wake something raw and alive inside you, and tours that let you slow down and truly see what surrounds you. From remote Himalayan paths to quiet alpine lakes, from dense jungle to high mountain air, every journey is shaped to feel personal rather than packaged.
+With Kafali Adventure, you do not just move through Nepal. You feel it. And somewhere along the trails, rivers, and mountain wind, you begin to meet a version of yourself you did not know was there.
+</p>
+    </div>
+    <div class="footer">
+        <div class="top">
+            <img src="assets/vectors/logo.png" alt="">
+            <button id="toTopBtn">↑ </button></div>
+                <div class="sections">
+        <h1>SUPPORT</h1>
+        <ul>
+            <li><a href="">FAQs</a></li>
+            <li><a href="">Contact Us</a></li>
+            <li><a href="">Whatsapp</a></li>                        
+            
+        </ul>
+        <h1>OUR TRIPS</h1>
+        <ul>
+            <li><a href="">Saipal</a></li>
+            <li><a href="">Api</a></li>
+            <li><a href="">Khaptad</a></li>
+            <li><a href="">Rara</a></li>
+            <li><a href="">Shey Phoksundo</a></li>
+            <li><a href="">Mustang</a></li>
+            <li><a href="">Rafting</a></li>
+            <li><a href="">Jungle Safari</a></li>
+        </ul>
+        <h1>FOLLOW US ON</h1>
+        <ul>
+            <li><a href="">Instagram</a></li>
+            <li><a href="">Facebook</a></li>
+        </ul>
+    </div>
+    </div>
+
+</body>
+<script>
+function sidemenu(){
+    const menu = document.getElementById("navLinks");
+    const btn = document.getElementById("menuBtn");
+    const overlay = document.getElementById("overlay");
+
+    menu.classList.toggle("open");
+    btn.classList.toggle("active");
+    overlay.classList.toggle("active");
+}
+  document.getElementById("toTopBtn").addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+
+</script>
+</html>

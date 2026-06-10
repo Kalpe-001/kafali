@@ -1,0 +1,738 @@
+*{
+    font-family: Inter;
+    margin: 0;
+    padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+hr{
+    opacity: .4;
+}
+@font-face {
+  font-family: 'Panchang';
+  src: url('../fonts/Panchang-Variable.woff2') format('woff2'),
+       url('../fonts/Panchang-Variable.woff') format('woff'),
+       url('../fonts/Panchang-Variable.ttf') format('truetype');
+  font-weight: 200 800;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Alpino';
+  src: url('../fonts/Alpino-Variable.woff2') format('woff2'),
+       url('../fonts/Alpino-Variable.woff') format('woff'),
+       url('../fonts/Alpino-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+  font-style: normal;
+}
+
+
+
+nav{
+    height: 120px;
+    background-color: rgba(255, 255, 255, 0);
+    width: 100%;
+    top: 0;
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    padding: 10px 20px 0px 0px;
+    box-sizing: border-box;
+
+}
+
+.nav-links {
+    z-index: 10;
+    position: fixed;
+
+    top: 0;
+    left: -250px; /* hidden off-screen */
+    width: 200px;
+    height: 100vh;
+    background:rgb(255, 255, 255);
+    padding-top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: left .5s ease;
+    padding-left: 20px;
+    font-weight: 500;
+
+}
+
+.nav-links li{
+    list-style: none;
+}
+.nav-links a {
+    color: rgb(10, 66, 129);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing:0px;
+    font-family: 'Panchang';
+}
+
+/* when open */
+.nav-links.open {
+    left: 0;
+}
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    z-index: 5;
+}
+
+/* show overlay */
+.overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+/*LOGO*/
+nav img{
+    width: 230px;
+    object-fit: cover;
+}
+/* HAMBURGER*/
+nav .hamburger{
+    width: 40px;
+    margin-left: auto;
+    padding: 10px 0px;
+}
+.hamburger img{
+    width: 100%;
+    fill: white;
+}
+.hamburger button{
+
+    background-color: transparent;
+    border: none;
+    transition: transform .4s ease;
+}
+#menuBtn.active{
+    transform:rotate(90deg);
+}
+
+/*HERO SECTION */
+.hero{
+    width: 100%;
+    overflow: hidden;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+}
+.hero img{
+    height: 500px;
+    object-fit: cover;
+    object-position: left;
+}
+.hero h1{
+    font-family:'Panchang';
+    font-size: 1.6rem;
+    margin: 15px 0px;
+    text-align: center;
+    color: rgb(10, 66, 129);
+}
+.hero p{
+    font-family: "Alpino";
+    text-align: center;
+    padding: 15px;
+}
+.filters{
+    width: 100%;
+    height: 130px;
+    display: flex;
+    flex-direction: row;
+}
+.cards p{
+    font-family: 'Alpino';
+    font-weight: 600;
+}
+.cards{
+    width: 33%;
+    background-color: rgba(103, 174, 255, 0.4);
+    text-align: center;
+    color: rgb(30,30,30);
+    text-decoration: none;
+    opacity: .6;
+    border-left: 1px solid white;
+    border-right: 1px solid white;
+}
+.cards.active{
+    background-color: rgba(10, 66, 129, 0);
+    box-shadow: 0px 0px 4px rgba(0,0,0,0.5);
+    opacity: 1;
+}
+.cards img{
+    width: 60px;
+    padding: 10px 10px;
+}
+
+.packages{
+    display: flex;
+    flex-direction: column;
+}
+.packages .infotab{
+    padding: 20px;
+    box-sizing: border-box;
+}
+.packages .infotab p{
+    color: black;
+    font-family: 'Alpino';
+    font-weight: 600;
+}
+.packages .infotab p span{
+    color: rgb(10, 66, 129,0.9);
+    font-weight: 900;
+}
+.containers{
+    display: flex;
+    flex-direction: column;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.container img{
+    height: 200px;
+    object-fit: cover;
+}
+.info{
+    padding: 15px 0px;
+}
+.container h1{
+    color: rgb(40,40,40);
+    font-family: 'Panchang';
+    font-weight: 700;
+    font-size: 1rem;
+}
+.container .info h3{
+    font-family: 'Alpino';
+    color: rgb(10, 66, 129,0.9);
+}
+.containers ul{
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    margin-left: 20px;
+    gap: 15px;
+    padding-bottom: 10px;
+}
+.containers ul li::marker{
+    color: rgb(10, 66, 129,0.9);
+}
+.containers ul li{
+    list-style: square;
+    color: rgb(40,40,40,0.6);
+    font-size:14px;
+    font-weight: 300;
+}
+.meta{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    justify-content: space-around;
+}
+.time{
+    width: 33%;
+    padding: 10px;
+    box-sizing: border-box;
+    align-items: center;
+}
+.time p{
+    color: rgb(30,30,30,0.6);
+    font-size: .6rem;
+    font-weight: 700;
+        font-family: 'Alpino';
+
+}
+.time span{
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: rgb(10, 66, 129,0.9);
+}
+.category{
+    width: 33%;
+    padding: 10px;
+    box-sizing: border-box;
+    align-items: center;
+}
+.category p{
+        font-family: 'Alpino';
+        font-weight: 400;
+        
+}
+.difficulty{
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    box-sizing: border-box;
+
+    
+}
+.difficulty p{
+    font-size: .6rem;
+    font-weight: 500;
+    color: rgb(30,30,30,0.6);
+}
+.wheel {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  position: relative;
+  background: conic-gradient(green 0% 0%, #989898 0% 100%);
+}
+
+/* inner cut to make it a ring */
+.wheel::after {
+  content: "";
+  position: absolute;
+  width: 60%;
+  height: 60%;
+  background: #ffffff;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.easy {
+  background: conic-gradient(rgb(10,66,129,0.9) 0% 33%, #858585 33% 100%);
+}
+.moderate {
+  background: conic-gradient(rgb(10,66,129,0.9) 0% 66%, #858585 66% 100%);
+}
+.advanced {
+  background: conic-gradient(rgb(10,66,129,0.9) 0% 100%, #858585 100% 100%);
+}
+
+.buttons{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.book{
+    width: 100px;
+    font-size: .6rem;
+    height: 35px;
+    font-family: 'Panchang';
+    font-weight: 700;
+    border: none;
+    background-color: rgb(10, 66, 129,0.9);
+    color: white;
+}
+.enquire{
+    width: 120px;
+    font-size: .6rem;
+    height: 35px;
+    font-family: 'Panchang';
+    font-weight: 700;
+    border: 2px solid rgb(10, 66, 129,0.8);
+    background-color: white;
+    color: rgb(30,30,30);
+}
+.pricing{
+    text-align: right;
+    padding: 20px 0px;
+}
+.pricing p{
+    font-size: .7rem;
+    color: rgb(30,30,30,0.7);
+    font-weight: 300;
+}
+.pricing p span{
+    color: rgb(63, 136, 61);
+    opacity: 1;
+    font-size: 1.5rem;
+    font-family: 'Alpino';
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(70, 172, 255, 0.2);
+    padding-bottom: 130px;
+}
+.about button{
+    width: 150px;
+    font-size: .8rem;
+    height: 40px;
+    font-family: 'Panchang';
+    font-weight: 700;
+    border: none;
+    background-color: rgb(10, 66, 129,0.9);
+    color: white;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+.about h1{
+    font-family: 'Panchang';
+    font-size: 1.3rem;
+    padding: 50px;
+}
+.about p{
+    font-size: 1rem;
+    font-family: 'Alpino';
+    padding: 0px 20px;
+    font-weight: 300;
+}
+.footer{
+    width: 100%;
+    background-color: rgb(20,20,20);
+}
+.footer img{
+    width: 200px;
+}
+.footer .top{
+    display: flex;
+    justify-content: space-between;
+    padding-top:100px;
+}
+.footer button{
+    width: 50px;  
+    margin:10px 20px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 300;
+    background-color: transparent;
+    border: 1px solid white;
+    transition: .2s ease;
+}
+.footer button:active{
+    background-color: white;
+    color: rgb(20,20,20);
+}
+
+.footer .sections h1{
+    font-family: 'Panchang';
+    font-size: .8rem;
+    color: white;
+    padding: 20px;
+}
+.footer .sections ul li a{
+    font-size: 1.1rem;
+    font-family: 'Alpino';
+    padding: 0px 20px;
+    font-weight: 300;
+    color: rgb(255,255,255,0.7);
+    text-decoration: none;
+}
+.footer .sections ul{
+    padding-bottom: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+/*CONTACT PAGE*/
+.form{
+    width: 90%;
+    margin: 0 auto;
+    padding: 10px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+form label{
+        font-family: 'Alpino';
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: rgb(30,30,30);
+}
+form input{
+    height: 50px;
+    border: 1px solid rgba(20,20,20,0.4);
+    padding-left: 10px;
+    margin-bottom: 15px;
+    transition: border .3s ease;
+    font-family: 'Alpino';;
+}
+form input:focus{
+    outline: none;
+    border: 1px solid rgba(103, 174, 255, 0.4);
+}
+form textarea{
+    height: 200px;
+    border: 1px solid rgba(20,20,20,0.4);
+    padding: 10px;
+    margin-bottom: 15px;
+    transition: border .3s ease;
+    font-family: 'Alpino';
+}
+form select{
+    border: 1px solid rgba(20,20,20,0.4);
+    padding: 10px;
+    margin-bottom: 15px;
+    transition: border .3s ease;
+    font-family: 'Alpino';
+}
+form select:focus{
+    outline: none;
+       border: 1px solid rgba(103, 174, 255, 0.4); 
+}
+form textarea:focus{
+    outline: none;
+    border: 1px solid rgba(103, 174, 255, 0.4);
+}
+form button{
+    width: 150px;
+    height:45px ;
+    border: none;
+    background-color: rgb(10, 66, 129);
+    color: white;
+    font-size: .7rem;
+    font-family: 'Panchang';
+    font-weight: 600;;
+}
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgb(10, 66, 129); /* navy theme */
+  color: white;
+  padding: 14px 18px;
+  border-radius: 0px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  opacity: 0;
+  transform: translateY(20px);
+
+  transition: 0.3s ease;
+  pointer-events: none;
+}
+
+.toast span{
+    font-family: 'Alpino';
+    font-size: 17px;
+}
+/* when active */
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/*PACKAGE DETAILS */
+ .infotab {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px 0px;
+    box-sizing: border-box;
+}
+.infotab p{
+        text-align: left;
+        padding: 0px;
+    font-size: .8rem;
+    font-family: 'Alpino';
+    font-weight: 600;
+    color: rgba(30,30,30,0.8);
+}
+.infotab h1{
+    color: rgb(10, 66, 129);
+    text-align: left;
+}
+.infotab h3{
+    font-size: 1rem;
+}
+.infotab h4{
+    background-color: black;
+    color: white;
+    font-size: .6rem;
+    padding: 5px 10px;
+    width: 50px;
+    height: 15px;
+    font-weight: 600;
+}
+.navigate{
+    width: 100%;
+    background-color: rgb(154, 200, 252);
+    position: sticky;
+    top: 0%;
+    height: 50px;
+}
+.navigate ul{
+    display: flex;
+    flex-direction: row;
+}
+.navigate ul button{
+    width: 33.3333%;
+    border: none;
+    background-color: transparent;
+    height: 60px;
+    font-weight: 600;
+    font-size: .8rem;
+
+}
+.navigate {
+  position: sticky;
+  top: 0;
+  background: rgb(184, 217, 255);
+  display: flex;
+  justify-content: space-around;
+  z-index: 100;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 15px;
+  font-weight: 600;
+  position: relative;
+  cursor: pointer;
+  color: rgba(0,0,0,0.6);
+}
+
+.tab.active {
+  color: rgb(40,40,40);
+    transition: .3s ease;
+}
+
+.tab.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+  width: 100%;
+  height: 2px;
+  background: rgb(40,40,40);
+    transition: .3s ease;
+}
+
+#itinerary{
+        background-color: rgba(70, 172, 255, 0.2);
+        width: 90%;
+        margin: 0 auto;
+        padding: 40px 5px;
+}
+#itinerary h1{
+    font-family: 'Panchang';
+    font-size: 1.5rem;
+    color: rgb(10, 66, 129);
+}
+.day-no{
+    font-size: .7rem;
+    font-weight: 700;
+    color: rgb(10, 66, 129);
+    padding-top: 30px;
+}
+.day button{
+    background-color: transparent;
+    border: none;
+    font-family: 'Alpino';
+    font-weight: 500;
+    font-size: 1.5rem;
+    text-align: left;
+}
+.day-content{
+    font-size: .9rem;
+    font-family: 'Alpino';
+    font-weight: 300;
+    opacity: .8;
+}
+.cta{
+    width: 90%;
+    margin: 0 auto;
+    padding: 50px 20px;
+    background-color:rgb(20,20,20);
+    box-sizing: border-box;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+}
+.cta h2{
+    font-family: "Panchang";
+    font-weight: 700;
+    font-size: 1rem;
+    text-align: center;
+    color: white;
+}
+.cta p{
+    font-family: 'Alpino';
+    font-weight: 300;
+    color: white;
+    text-align: center;
+}
+.cta button{
+    width: 120px;
+    font-size: .8rem;
+    height: 35px;
+    font-family: 'Panchang';
+    font-weight: 700;
+    border: none;
+    background-color: rgb(10, 66, 129,0.9);
+    color: white;
+}
+.cta a{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+}
+.help{
+    width: 80%;
+    height: 230px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    background-color:rgb(254, 254, 254);
+    box-sizing: border-box;
+    margin-top: 40px;
+    display: flex;
+    border: 2px solid rgb(10, 66, 129);
+    flex-direction: column;
+    margin-bottom: 100px;
+
+}
+.help h3{
+    font-family: "Panchang";
+    font-weight: 700;
+    font-size: 1rem;
+    text-align: center;
+    color: rgb(10, 66, 129)
+}
+.help p{
+    font-family: 'Alpino';
+    font-weight: 300;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+.help button{
+    width: 120px;
+    font-size: .8rem;
+    height: 35px;
+    font-family: 'Panchang';
+    font-weight: 700;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid rgb(10, 66, 129);
+    color:rgb(10, 66, 129);
+}
+
+.help a{
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+}

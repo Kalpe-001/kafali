@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the Destination</title>
+</head>
+<body>
+
+    <nav>
+        <img src="assets/vectors/logo.png" alt="">
+        <div class="hamburger">
+            <button onclick="sidemenu()" id="menuBtn">
+                <img src="assets/vectors/hamburger.png" alt="">
+            </button>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="home.html#packages">PACKAGES</a></li>
+        </ul>
+    </nav>
+
+    <div class="overlay" id="overlay" onclick="sidemenu()"></div>
+
+    <div class="hero">
+        <img src="assets/hero.jpg" alt="">
+        <h1>THE DESTINATION</h1>
+    </div>
+
+    <div class="filters">
+        <a href="home.html" class="cards">
+            <img src="assets/vectors/v1.png" alt="">
+            <p>Our Packages</p>
+        </a>
+        <a href="destination.html" class="cards active">
+            <img src="assets/vectors/v3.png" alt="">
+            <p>About the Destination</p>
+        </a>
+        <a href="about.html" class="cards">
+            <img src="assets/vectors/f3.png" alt="">
+            <p>About our Local Team</p>
+        </a>
+    </div>
+
+<div class="about" style="background-color: transparent;">
+    <h1>ABOUT WESTERN NEPAL</h1>
+
+    <p>
+Western Nepal is not a single landscape  it is a vertical world stacked across three distinct ecological zones: the Terai plains, the mid-hills, and the high Himalayan mountains. Each layer changes everything  climate, culture, lifestyle, and even the rhythm of life itself.
+    </p>
+
+    <br>
+
+    <p>
+The Terai region in the southern belt, including areas of Kailali and Kanchanpur, is flat, warm, and agriculturally rich. Here, dense forests like Shuklaphanta National Park and Bardiya National Park hold one of Nepal’s most important wildlife corridors. Rhinos, deer, crocodiles, and migratory birds define this lowland ecosystem, along with Tharu communities whose culture, architecture, and traditions are deeply tied to the land.
+    </p>
+
+    <br>
+
+    <p>
+As you move north, the landscape shifts into the hilly region  districts like Dang, Surkhet, Dailekh, Achham, Bajura, and Bajhang form a complex terrain of ridges, valleys, rivers, and terraced farms. This is where most trekking approaches begin. Life here is slower and more isolated, connected by winding roads, suspension bridges, and long walking trails that link scattered villages together.
+    </p>
+
+    <br>
+
+    <p>
+The hills gradually transition into more remote and rugged terrain as elevation increases. Forests become denser, rivers cut deeper into valleys, and human settlements grow fewer. This middle zone is where culture and geography overlap most strongly  blending Hindu traditions, local indigenous practices, and mountain survival lifestyles.
+    </p>
+
+    <br>
+
+    <p>
+Above this lies the mountainous region  districts like Dolpa, Humla, Mugu, and the high reaches of Bajhang and Darchula. This is where Saipal Himal and Api Himal dominate the skyline. The terrain becomes harsh and dramatic, with alpine deserts, glacial rivers, and high passes that remain snow-covered for much of the year.
+    </p>
+
+    <br>
+
+    <p>
+Mustang sits in a unique rain-shadow zone within this mountain belt, creating a cold desert landscape that feels more like Tibet than the rest of Nepal. Meanwhile, Rara Lake in Mugu lies hidden between forested ridges, forming Nepal’s largest and deepest alpine lake basin  a contrast of still water surrounded by high peaks.
+    </p>
+
+    <br>
+
+    <p>
+What makes Western Nepal extraordinary is how quickly these three worlds change. In a single journey, you can move from tropical plains to alpine wilderness, from dense forests to barren cliffs, and from busy agricultural valleys to completely silent mountain basins.
+    </p>
+
+    <br>
+
+    <p>
+Our journeys are designed to follow this natural vertical transition  starting from the Terai, passing through the hills, and reaching deep into the Himalayan region where Saipal, Api, Khaptad, Rara, and Mustang define the final horizon.
+    </p>
+
+    <br>
+
+    <p>
+This is not just geography. It is a full descent into and ascent through Nepal itself.
+    </p>
+            <a href="home.html#packages" style="margin: 0 auto;">
+            <button>
+                EXPLORE PACKAGES
+            </button>
+        </a>
+</div>
+
+
+    <div class="footer">
+        <div class="top">
+            <img src="assets/vectors/logo.png" alt="">
+            <button id="toTopBtn">↑</button>
+        </div>
+
+        <div class="sections">
+            <h1>SUPPORT</h1>
+            <ul>
+                <li><a href="">FAQs</a></li>
+                <li><a href="">Contact Us</a></li>
+                <li><a href="">Whatsapp</a></li>
+            </ul>
+
+            <h1>OUR TRIPS</h1>
+            <ul>
+                <li><a href="">Saipal</a></li>
+                <li><a href="">Api</a></li>
+                <li><a href="">Khaptad</a></li>
+                <li><a href="">Rara</a></li>
+                <li><a href="">Shey Phoksundo</a></li>
+                <li><a href="">Mustang</a></li>
+                <li><a href="">Rafting</a></li>
+                <li><a href="">Jungle Safari</a></li>
+            </ul>
+
+            <h1>FOLLOW US ON</h1>
+            <ul>
+                <li><a href="">Instagram</a></li>
+                <li><a href="">Facebook</a></li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+
+<script>
+function sidemenu(){
+    document.getElementById("navLinks").classList.toggle("open");
+    document.getElementById("menuBtn").classList.toggle("active");
+    document.getElementById("overlay").classList.toggle("active");
+}
+
+document.getElementById("toTopBtn").addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+});
+</script>
+
+</html>

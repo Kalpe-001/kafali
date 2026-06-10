@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<nav>
+    <img src="assets/vectors/logo.png" alt="">
+    <div class="hamburger">
+        <button onclick="sidemenu()" id="menuBtn"><img src="assets/vectors/hamburger.png" alt=""></button>
+    </div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="contact.html">CONTACT US</a></li>
+        <li><a href="">PACKAGES</a></li>
+    </ul>
+</nav>
+<div class="hero">
+<img src="assets/packages/rafting.jpg" style="object-position: center;">
+<div class="infotab">
+<p>1-DAY ADVENTURE</p>
+<h1>TRISULI RAFTING</h1>
+</div>
+</div>
+
+<section id="itinerary">
+<h1>ITINERARY (TIME BASED)</h1>
+
+<div class="day"><div class="day-no">7:00 AM</div><div class="day-content">Departure from Kathmandu</div></div>
+<div class="day"><div class="day-no">10:00 AM</div><div class="day-content">Arrival + safety briefing</div></div>
+<div class="day"><div class="day-no">11:00 AM</div><div class="day-content">Rafting begins</div></div>
+<div class="day"><div class="day-no">1:00 PM</div><div class="day-content">Lunch break by river</div></div>
+<div class="day"><div class="day-no">2:00 PM</div><div class="day-content">Continue rafting</div></div>
+<div class="day"><div class="day-no">4:00 PM</div><div class="day-content">End session + return</div></div>
+
+</section>
+    <div class="footer">
+        <div class="top">
+            <img src="assets/vectors/logo.png" alt="">
+            <button id="toTopBtn">↑ </button></div>
+                <div class="sections">
+        <h1>SUPPORT</h1>
+        <ul>
+            <li><a href="">FAQs</a></li>
+            <li><a href="">Contact Us</a></li>
+            <li><a href="">Whatsapp</a></li>                        
+            
+        </ul>
+        <h1>OUR TRIPS</h1>
+        <ul>
+            <li><a href="">Saipal</a></li>
+            <li><a href="">Api</a></li>
+            <li><a href="">Khaptad</a></li>
+            <li><a href="">Rara</a></li>
+            <li><a href="">Shey Phoksundo</a></li>
+            <li><a href="">Mustang</a></li>
+            <li><a href="">Rafting</a></li>
+            <li><a href="">Jungle Safari</a></li>
+        </ul>
+        <h1>FOLLOW US ON</h1>
+        <ul>
+            <li><a href="">Instagram</a></li>
+            <li><a href="">Facebook</a></li>
+        </ul>
+    </div>
+    </div>
+</body>
+<script>
+    
+function sidemenu(){
+    const menu = document.getElementById("navLinks");
+    const btn = document.getElementById("menuBtn");
+    const overlay = document.getElementById("overlay");
+
+    menu.classList.toggle("open");
+    btn.classList.toggle("active");
+    overlay.classList.toggle("active");
+}
+  document.getElementById("toTopBtn").addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+
+function showToast(message = "Message sent successfully") {
+  const toast = document.getElementById("toast");
+
+  // change text dynamically
+  toast.querySelector("span").textContent = message;
+
+  // show toast
+  toast.classList.add("show");
+
+  // hide after 3 seconds
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 3000);
+}
+function handleSubmit(event) {
+  event.preventDefault();
+
+  // show toast
+  showToast("We’ll get back to you within 24 hours");
+
+  // reset form
+  event.target.reset();
+}
+const tabs = document.querySelectorAll(".tab");
+const sections = document.querySelectorAll("section");
+
+// click → scroll
+tabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    const target = document.getElementById(tab.dataset.target);
+    target.scrollIntoView({ behavior: "smooth" });
+  });
+});
+
+// scroll → active tab
+window.addEventListener("scroll", () => {
+  let current = "";
+
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 150;
+    const sectionHeight = section.clientHeight;
+
+    if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+      current = section.id;
+    }
+  });
+
+  tabs.forEach(tab => {
+    tab.classList.remove("active");
+    if (tab.dataset.target === current) {
+      tab.classList.add("active");
+    }
+  });
+});
+</script>
+</html>

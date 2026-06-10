@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <img src="assets/vectors/logo.png" alt="">
+        <div class="hamburger">
+            <button onclick="sidemenu()" id="menuBtn"><img src="assets/vectors/hamburger.png" alt=""></button>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="home.html#packages">PACKAGES</a></li>
+        </ul>
+    </nav>
+
+    <div class="overlay" id="overlay" onclick="sidemenu()"></div>
+
+    <div class="hero">
+        <img src="assets/hero.jpg" alt="">
+        <h1>OUR LOCAL TEAM</h1>
+    </div>
+
+    <div class="filters">
+        <a href="home.html" class="cards ">
+            <img src="assets/vectors/v1.png" alt="">
+            <p>Our Packages</p>
+        </a>
+        <a href="destination.html" class="cards">
+            <img src="assets/vectors/v3.png" alt="">
+            <p>About the Destination</p>
+        </a>
+        <a href="about.html" class="cards active">
+            <img src="assets/vectors/f3.png" alt="">
+            <p>About our Local Team</p>
+        </a>
+    </div>
+
+    <div class="about" style="background-color: transparent;">
+        <h1>MEET KAFALI ADVENTURE</h1>
+
+        <p>
+Kafali Adventure is a locally rooted trekking and travel company built with one simple idea — to show the real Nepal, not the packaged version of it.
+
+We are based in Western Nepal, where mountains are quieter, trails are less crowded, and stories are deeper than just destinations. Every journey we design is guided by local knowledge, lived experience, and respect for the land we call home.
+        </p>
+
+        <br>
+
+        <p>
+Our team consists of experienced local guides, mountain trekkers, and field experts who have spent years navigating the routes of Saipal, Api, Khaptad, Rara, and the remote Himalayan valleys.
+
+We don’t just lead treks — we grew up around them.
+        </p>
+
+        <br>
+
+        <p>
+At the heart of it all is <b>Mukund Singh KC</b>, the founder of Kafali Adventure. Born and raised in Nepal’s far-west region, Mukund started this company with a vision to bring responsible, meaningful, and immersive travel experiences to people who want more than just sightseeing.
+
+His focus has always been simple:
+authentic journeys, local empowerment, and respectful tourism.
+        </p>
+
+        <br>
+
+        <p>
+We believe travel should not feel rushed or artificial. It should feel human.
+
+That’s why every member of our team is trained not just in safety and logistics, but also in storytelling, cultural respect, and environmental responsibility.
+
+When you travel with us, you are not joining a company, you are walking with people who call these mountains home.Our team works across some of the most remote and beautiful regions of Nepal ranging from Saipal and Api to Rara, Khaptad, and beyond.
+
+If you want to see these regions in detail, explore our packages section to find the journeys we currently offer.
+        </p>
+        <button>VIEW PACKAGES</button>
+    </div>
+
+    <div class="footer">
+        <div class="top">
+            <img src="assets/vectors/logo.png" alt="">
+            <button id="toTopBtn">↑ </button>
+        </div>
+
+        <div class="sections">
+            <h1>SUPPORT</h1>
+            <ul>
+                <li><a href="">FAQs</a></li>
+                <li><a href="">Contact Us</a></li>
+                <li><a href="">Whatsapp</a></li>                        
+            </ul>
+
+            <h1>OUR TRIPS</h1>
+            <ul>
+                <li><a href="">Saipal</a></li>
+                <li><a href="">Api</a></li>
+                <li><a href="">Khaptad</a></li>
+                <li><a href="">Rara</a></li>
+                <li><a href="">Shey Phoksundo</a></li>
+                <li><a href="">Mustang</a></li>
+                <li><a href="">Rafting</a></li>
+                <li><a href="">Jungle Safari</a></li>
+            </ul>
+
+            <h1>FOLLOW US ON</h1>
+            <ul>
+                <li><a href="">Instagram</a></li>
+                <li><a href="">Facebook</a></li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+
+<script>
+function sidemenu(){
+    const menu = document.getElementById("navLinks");
+    const btn = document.getElementById("menuBtn");
+    const overlay = document.getElementById("overlay");
+
+    menu.classList.toggle("open");
+    btn.classList.toggle("active");
+    overlay.classList.toggle("active");
+}
+
+document.getElementById("toTopBtn").addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+
+</html>

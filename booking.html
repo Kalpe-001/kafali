@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <img src="assets/vectors/logo.png" alt="">
+        <div class="hamburger">
+            <button onclick="sidemenu()" id="menuBtn"><img src="assets/vectors/hamburger.png" alt=""></button>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="home.html#packages">PACKAGES</a></li>
+        </ul>
+    </nav>
+        <div class="overlay" id="overlay" onclick="sidemenu()"></div>
+        <div class="hero" style="margin-bottom:-100px;">
+            <img  id="tripImage" src="" alt="" style="object-position: center;">
+        </div>
+        <div class="trip-summary container" >
+    <div class="infotab" style="gap: 10px; display: flex; flex-direction: column; padding-top: -50px;">
+
+                <p  id="tripDays" style="font-size: 1rem;"></p>
+         <h1 class="" id="tripName" style="padding-top: 0px; margin-top: 0px; color: rgb(10,66,129); font-size: 1.5rem;;" >Select a trip</h1>
+    <h4 id="tripType"></h4>
+    <h3 id="tripPrice" style="color: rgb(29, 139, 29); font-family: 'Alpino';"></h3>
+
+    </div>
+
+</div>
+    <div class="form">
+        <form action="" onsubmit="handleSubmit(event)">
+
+    <!-- StaticForms API KEY -->
+    <input type="hidden" name="apiKey" value="sf_j76lggcajemg2d29igk986l9" required>
+
+    <label>Fill out the form and we’ll get back to you soon</label>
+
+    <!-- BASIC INFO -->
+    <div class="basic-info">
+
+        <input style="width: 250px;" type="text" name="name" placeholder="Full Name" required>
+
+        <input style="width: 250px;" type="email" name="email" placeholder="Email Address" required>
+
+        <input style="width: 250px;" type="number" name="phone" placeholder="Phone Number" required>
+
+    </div>
+
+    <!-- TRIP INFO -->
+    <label>Trip Details</label>
+
+    <div class="package-contact">
+
+        <!-- This will be auto-filled later via JS -->
+        <input type="text" id="package" name="package" placeholder="Selected Package" readonly required>
+
+        <input type="date" name="date" required>
+
+        <input type="number" name="travellers" placeholder="No. of Travellers" min="1" required>
+
+    </div>
+
+    <!-- EXPERIENCE LEVEL -->
+    <label>Trekking Experience Level</label>
+    <select name="experience" required>
+    
+        <option value="">Select your experience</option>
+        <option value="beginner">Beginner</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="experienced">Experienced</option>
+    </select>
+
+    <!-- OPTIONAL INFO -->
+    <label>Additional Information</label>
+
+    <textarea name="message" placeholder="Health conditions, special requests, or questions..."></textarea>
+
+    <!-- EMERGENCY CONTACT -->
+    <input type="text" name="emergency_contact" placeholder="Emergency Contact Number (optional)">
+
+    <!-- SUBMIT -->
+    <button type="submit">SEND INQUIRY</button>
+
+</form>
+    </div>
+        <div class="footer">
+        <div class="top">
+            <img src="assets/vectors/logo.png" alt="">
+            <button id="toTopBtn">↑ </button></div>
+                <div class="sections">
+        <h1>SUPPORT</h1>
+        <ul>
+            <li><a href="">FAQs</a></li>
+            <li><a href="">Contact Us</a></li>
+            <li><a href="">Whatsapp</a></li>                        
+            
+        </ul>
+        <h1>OUR TRIPS</h1>
+        <ul>
+            <li><a href="">Saipal</a></li>
+            <li><a href="">Api</a></li>
+            <li><a href="">Khaptad</a></li>
+            <li><a href="">Rara</a></li>
+            <li><a href="">Shey Phoksundo</a></li>
+            <li><a href="">Mustang</a></li>
+            <li><a href="">Rafting</a></li>
+            <li><a href="">Jungle Safari</a></li>
+        </ul>
+        <h1>FOLLOW US ON</h1>
+        <ul>
+            <li><a href="">Instagram</a></li>
+            <li><a href="">Facebook</a></li>
+        </ul>
+    </div>
+    </div>
+        <div id="toast" class="toast">
+  <span> Message sent successfully <br>We'll get back to you within 24 hours</span>
+</div>
+</body>
+<script>
+    function showToast(message = "Message sent successfully") {
+  const toast = document.getElementById("toast");
+
+  // change text dynamically
+  toast.querySelector("span").textContent = message;
+
+  // show toast
+  toast.classList.add("show");
+
+  // hide after 3 seconds
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 3000);
+}
+function handleSubmit(event) {
+  event.preventDefault();
+
+  // show toast
+  showToast("We’ll get back to you within 24 hours");
+
+  // reset form
+  event.target.reset();
+}
+    function sidemenu(){
+    const menu = document.getElementById("navLinks");
+    const btn = document.getElementById("menuBtn");
+    const overlay = document.getElementById("overlay");
+
+    menu.classList.toggle("open");
+    btn.classList.toggle("active");
+    overlay.classList.toggle("active");
+}
+  document.getElementById("toTopBtn").addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+document.addEventListener("DOMContentLoaded", function () {
+
+const trips = {
+  saipal: {
+    name: "SAIPAL BASE CAMP",
+    days: "12 DAYS ADVENTURE",
+    price: "$965",
+    type: "TREKKING",
+    image: "assets/packages/saipal.jpg"
+  },
+
+  api: {
+    name: "API BASE CAMP",
+    days: "10 DAYS ADVENTURE",
+    price: "$899",
+    type: "TREKKING",
+    image: "assets/packages/api.jpg"
+  },
+
+  khaptad: {
+    name: "KHAPTAD NATIONAL PARK",
+    days: "7 DAYS ADVENTURE",
+    price: "$520",
+    type: "TREKKING",
+    image: "assets/packages/khaptad.jpg"
+  },
+
+  rara: {
+    name: "RARA LAKE TOUR",
+    days: "6 DAYS ADVENTURE",
+    price: "$450",
+    type: "TOUR",
+    image: "assets/packages/rara.jpg"
+  },
+
+  shey_phoksundo: {
+    name: "SHEY PHOKSUNDO NATIONAL PARK",
+    days: "8 DAYS ADVENTURE",
+    price: "$780",
+    type: "TOUR",
+    image: "assets/packages/shey-phoksundo.jpeg"
+  },
+
+  mustang: {
+    name: "MUSTANG TOUR",
+    days: "9 DAYS ADVENTURE",
+    price: "$920",
+    type: "TOUR",
+    image: "assets/packages/mustang.jpg"
+  },
+
+  jungle_safari: {
+    name: "JUNGLE SAFARI",
+    days: "3 DAYS ADVENTURE",
+    price: "$220",
+    type: "ADVENTURE",
+    image: "assets/packages/shuklaphanta.jpg"
+  },
+
+  jungle_walk: {
+    name: "JUNGLE WALK",
+    days: "3 DAYS ADVENTURE",
+    price: "$120",
+    type: "ADVENTURE",
+    image: "assets/packages/junglewalk.jpg"
+  },
+
+  rafting: {
+    name: "RIVER RAFTING",
+    days: "1 DAY ADVENTURE",
+    price: "$90",
+    type: "ADVENTURE",
+    image: "assets/packages/rafting.jpg"
+  }
+};
+    const params = new URLSearchParams(window.location.search);
+    const tripKey = params.get("trip");
+
+    const nameEl = document.getElementById("tripName");
+    const daysEl = document.getElementById("tripDays");
+    const priceEl = document.getElementById("tripPrice");
+    const typeEl = document.getElementById("tripType");
+    const imageEl = document.getElementById("tripImage");
+    const packageInput = document.getElementById("package");
+
+    if (tripKey && trips[tripKey]) {
+        const trip = trips[tripKey];
+
+        if (nameEl) nameEl.textContent = trip.name;
+        if (daysEl) daysEl.textContent = trip.days;
+        if (priceEl) priceEl.textContent = trip.price;
+        if (typeEl) typeEl.textContent = trip.type;
+        if (imageEl) imageEl.src = trip.image;
+
+        // THIS is your booking form fix
+        if (packageInput) packageInput.value = trip.name;
+
+    } else {
+        if (packageInput) packageInput.value = "Select a package from website";
+    }
+
+});
+</script>
+</html>

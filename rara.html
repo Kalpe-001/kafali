@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  
+    <nav>
+        <img src="assets/vectors/logo.png" alt="">
+        <div class="hamburger">
+            <button onclick="sidemenu()" id="menuBtn"><img src="assets/vectors/hamburger.png" alt=""></button>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="home.html">HOME</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="">PACKAGES</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <img src="assets/packages/rara.jpg" alt="" style="object-position: center;">
+        <div class="infotab">
+            <p>6-DAY ADVENTURE</p>
+            <h1>RARA LAKE TOUR</h1>
+            <h3>Nepal</h3>
+            <h4>TOUR</h4>
+        </div>
+    </div>
+
+    <div class="navigate">
+        <button class="tab active" data-target="summary">Summary</button>
+        <button class="tab" data-target="itinerary">Itinerary</button>
+        <button class="tab" data-target="book">Book Now</button>
+    </div>
+
+    <section id="summary"> 
+        <div class="meta" style="padding-top: 50px;">
+            <div class="category"><p>Tour</p></div>
+            <div class="difficulty"><div class="wheel easy"></div><p>EASY</p></div>
+        </div>
+
+        <div class="about" style="width: 90%; margin: 0 auto;">
+            <h1>WEST NEPAL, UNFILTERED</h1>
+            <p>
+Rara Lake is where silence turns into reflection. Hidden deep in the remote north-western region of Nepal, it is the country’s largest lake and one of its most peaceful natural escapes.
+
+Surrounded by alpine forests and snow-dusted peaks, Rara feels untouched by time. Unlike busy trekking routes, this journey is slow, calm, and deeply scenic.
+
+We designed this tour for those who want nature without rush. No extreme climbs, no pressure  just long roads, quiet trails, and the stillness of Rara itself.
+
+With Kafali Adventure, Rara is not just a destination. It is a feeling of pause.
+            </p>
+        </div>
+
+        <div class="about" style="background-color: transparent; padding: 0px;">
+            <h1 style="font-size: 1.5rem; color: rgb(10, 66, 129); text-align: left; padding-left: 20px;">KAFALI'S PERSPECTIVE</h1>
+            <p>
+We see Rara Lake as one of Nepal’s purest natural landscapes. It is not about difficulty or achievement, but about presence.
+
+Our focus is to keep the journey relaxed, respectful, and environmentally conscious. Rara’s ecosystem is fragile, and every step here should feel light and intentional.
+
+Rara is not something to conquer  it is something to quietly witness.
+            </p>
+        </div>
+
+        <div class="containers" style="padding: 20px;">
+            <h1 style="font-family: 'Panchang'; font-size: 1.5rem;text-align: left; color: rgb(10, 66, 129);padding-bottom: 30px;">TRIP <br>HIGHLIGHTS</h1>
+            
+            <ul>
+                <li>Nepal’s largest and most beautiful alpine lake</li>
+                <li>Remote western Himalayan landscape</li>
+                <li>Peaceful boating and lakeside exploration</li>
+                <li>Dense pine and juniper forests around Rara National Park</li>
+                <li>Easy and scenic travel route suitable for all travelers</li>
+                <li>Rare wildlife and birdlife sightings</li>
+                <li>Complete escape from crowded tourist routes</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="itinerary">
+        <h1>ITINERARY</h1>
+
+        <div class="day">
+            <div class="day-no">DAY 1</div>
+            <button class="day-title">Arrival in Kathmandu</button>
+            <div class="day-content">
+                Arrival in Kathmandu. Meet the team, briefing, and preparation for the journey to far-west Nepal.
+            </div>
+        </div>
+
+        <div class="day">
+            <div class="day-no">DAY 2</div>
+            <button class="day-title">Flight to Nepalgunj</button>
+            <div class="day-content">
+                Short flight to Nepalgunj, gateway to western Nepal. Overnight stay and preparation for next leg.
+            </div>
+        </div>
+
+        <div class="day">
+            <div class="day-no">DAY 3</div>
+            <button class="day-title">Flight to Jumla / Drive Start Point</button>
+            <div class="day-content">
+                Scenic flight to Jumla and transition into remote mountain region.
+            </div>
+        </div>
+
+        <div class="day">
+            <div class="day-no">DAY 4</div>
+            <button class="day-title">Journey Toward Rara Region</button>
+            <div class="day-content">
+                Gradual movement through forested trails and rural settlements toward Rara National Park.
+            </div>
+        </div>
+
+        <div class="day">
+            <div class="day-no">DAY 5</div>
+            <button class="day-title">Rara Lake Exploration</button>
+            <div class="day-content">
+                Reach Rara Lake. Walk around the lake, boating, photography, and full immersion in the landscape.
+            </div>
+        </div>
+
+        <div class="day">
+            <div class="day-no">DAY 6</div>
+            <button class="day-title">Return Journey</button>
+            <div class="day-content">
+                Begin return journey through the same scenic route back toward Nepalgunj / Kathmandu.
+            </div>
+        </div>
+
+    </section>
+
+    <section id="book">
+        <div class="cta">
+            <h2>READY TO EXPLORE RARA?</h2>
+            <p>Experience Nepal’s most peaceful and largest alpine lake in this 6-day journey.</p>
+            <a href="book-rara.html"><button>Book Now</button></a>
+        </div>
+
+        <div class="help">
+            <h3>STILL UNSURE?</h3>
+            <p>We’ll help you plan the perfect Rara experience based on your comfort and timing.</p>
+            <a href="contact.html"><button>Talk to Us</button></a>
+        </div>
+    </section>
+
+    <div class="overlay" id="overlay" onclick="sidemenu()"></div>
+
+    <div class="footer">
+        <div class="top">
+            <img src="assets/vectors/logo.png" alt="">
+            <button id="toTopBtn">↑ </button>
+        </div>
+
+        <div class="sections">
+            <h1>SUPPORT</h1>
+            <ul>
+                <li><a href="">FAQs</a></li>
+                <li><a href="">Contact Us</a></li>
+                <li><a href="">Whatsapp</a></li>                        
+            </ul>
+
+            <h1>OUR TRIPS</h1>
+            <ul>
+                <li><a href="">Saipal</a></li>
+                <li><a href="">Api</a></li>
+                <li><a href="">Khaptad</a></li>
+                <li><a href="">Rara</a></li>
+                <li><a href="">Shey Phoksundo</a></li>
+                <li><a href="">Mustang</a></li>
+                <li><a href="">Rafting</a></li>
+                <li><a href="">Jungle Safari</a></li>
+            </ul>
+
+            <h1>FOLLOW US ON</h1>
+            <ul>
+                <li><a href="">Instagram</a></li>
+                <li><a href="">Facebook</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+<script>
+    
+function sidemenu(){
+    const menu = document.getElementById("navLinks");
+    const btn = document.getElementById("menuBtn");
+    const overlay = document.getElementById("overlay");
+
+    menu.classList.toggle("open");
+    btn.classList.toggle("active");
+    overlay.classList.toggle("active");
+}
+
+document.getElementById("toTopBtn").addEventListener("click", function () {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+function showToast(message = "Message sent successfully") {
+  const toast = document.getElementById("toast");
+  toast.querySelector("span").textContent = message;
+  toast.classList.add("show");
+
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 3000);
+}
+
+function handleSubmit(event) {
+  event.preventDefault();
+  showToast("We’ll get back to you within 24 hours");
+  event.target.reset();
+}
+
+const tabs = document.querySelectorAll(".tab");
+const sections = document.querySelectorAll("section");
+
+tabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    const target = document.getElementById(tab.dataset.target);
+    target.scrollIntoView({ behavior: "smooth" });
+  });
+});
+
+window.addEventListener("scroll", () => {
+  let current = "";
+
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 150;
+    const sectionHeight = section.clientHeight;
+
+    if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+      current = section.id;
+    }
+  });
+
+  tabs.forEach(tab => {
+    tab.classList.remove("active");
+    if (tab.dataset.target === current) {
+      tab.classList.add("active");
+    }
+  });
+});
+
+</script>
+</html>
